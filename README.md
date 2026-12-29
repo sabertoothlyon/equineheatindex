@@ -1,6 +1,6 @@
 # Kualoa Equine Weather
 
-![equineheatindex](assets/cover.jpg)
+![equineheatindex](assets/cover.svg)
 
 Equine heat-index weather for the Kualoa Ranch area (Kualoa and Kaʻaʻawa).
 
